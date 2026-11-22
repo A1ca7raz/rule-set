@@ -4112,6 +4112,7 @@ msftncsi.com
 msftstatic.com
 msidentity.com
 msk-speedtest2.corbina.net
+msk.speedtest.reynard.cloud
 msn.com
 msocdn.com
 msocsp.com
@@ -5882,6 +5883,7 @@ speedtest.dvois.com
 speedtest.ecfaccess.net
 speedtest.ecmnet.com.br
 speedtest.ed.shawcable.net
+speedtest.edgefox.net
 speedtest.ediscom.net
 speedtest.eidnet.org
 speedtest.einet.etc.br
