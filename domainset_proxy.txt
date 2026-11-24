@@ -3433,6 +3433,7 @@ lg-vie.fdcservers.net
 lg-war.fdcservers.net
 lg.bcn1.es.everywan.com
 lg.mia.plasmarack.com
+lhr.speedtest.rustbanned.net
 liangzipic.com
 libgen.fun
 libraries.hund.io
@@ -5513,6 +5514,7 @@ speedtest-1.somvera.cat
 speedtest-6.aebc.com
 speedtest-ad-1.zoominternet.net
 speedtest-albany.greenlightnetworks.com
+speedtest-albuquerque.resoundnetworks.com
 speedtest-alm-nl.as215248.net
 speedtest-ams-nl.as215248.net
 speedtest-ams-nl.host-palace.com
@@ -6004,6 +6006,7 @@ speedtest.idnet.net.br
 speedtest.iftecnologia.net.br
 speedtest.ihrtelecom.com
 speedtest.il.mycci.net
+speedtest.ilitha.com
 speedtest.image1tech.net
 speedtest.imais.com.br
 speedtest.impactusnet.net.br
