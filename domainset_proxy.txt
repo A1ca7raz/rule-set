@@ -3324,6 +3324,7 @@ kali.org
 kami.smartone.com
 kansascity1.cabospeed.com
 kc-usercontent.com
+kc.speedtest.rustbanned.net
 kdata1.com
 kde.c3sl.ufpr.br
 kde.ip-connect.vn.ua
