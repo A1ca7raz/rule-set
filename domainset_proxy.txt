@@ -2216,7 +2216,6 @@ fr2.rpmfind.net
 fra-de-008.xvperf.net
 fra.speedtest.csgobans.com
 fra1speedtest01.skylogic.com
-frame.claudeusercontent.com
 framer.com
 framercdn.com
 framerstatic.com
@@ -5370,6 +5369,7 @@ spdtst.iad.xenyth.net
 spdtst.xenyth.net
 spec.org
 speed-bhm2.cspirefiber.com
+speed-fra.laudat.org
 speed-miss.systemlifeline.com
 speed-mix.dimensione.com
 speed-mix.dispaisy.systems
@@ -6353,6 +6353,7 @@ speedtest.spacelink.com
 speedtest.spectra.co
 speedtest.spectrumvoip.com
 speedtest.speedfi.xyz
+speedtest.speednetmacapa.com.br
 speedtest.springcom.com
 speedtest.sptel.com
 speedtest.squirrellogic.com
