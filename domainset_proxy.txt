@@ -21,7 +21,6 @@
 -.hbolb.onwardsmg.com
 -.hbounify-prod.evergent.com
 -.help.ubnt.com
--.inference.codeium.com
 -.news.ycombinator.com
 -.prod-api.crackle.com
 -.server.codeium.com
@@ -420,7 +419,6 @@ assets.map.brightcove.com
 assets.mastercard.com
 assets.matters.news
 assets.maxon.net
-assets.mcp.corespeed.io
 assets.media-platform.com
 assets.monei.com
 assets.monetizationos.com
@@ -815,6 +813,7 @@ cdn-plain.com
 cdn-public-apis.moonlock.com
 cdn-public.sociabble.com
 cdn-rdstaticassets.readdle.com
+cdn-resize-prod-com.500px.cloud
 cdn-seo.airdroid.com
 cdn-service.jp.sumologic.com
 cdn-share-sprites.flaticon.com
@@ -1111,6 +1110,7 @@ cdn.privacy.paramount.com
 cdn.prod.atlassian-dev.net
 cdn.promo.capcomusa.com
 cdn.promotekit.com
+cdn.protect.clerk.com
 cdn.pubnub.com
 cdn.quadpay.com
 cdn.quickemailverification.com
@@ -2263,7 +2263,6 @@ ftp.gnu.org
 ftp.gnu.org.ua
 ftp.harukasan.org
 ftp.kr.freebsd.org
-ftp.ktug.org
 ftp.linux.edu.lv
 ftp.litnet.lt
 ftp.ntua.gr
@@ -3618,7 +3617,6 @@ media.giphy.com
 media.glassdoor.com
 media.graphassets.com
 media.hachyderm.io
-media.hentaifreak.org
 media.infosec.exchange
 media.inhumanity.com
 media.invisioncic.com
@@ -3863,7 +3861,6 @@ mirror.mythic-beasts.com
 mirror.navercorp.com
 mirror.nbtelecom.com.br
 mirror.neolabs.kz
-mirror.netcologne.de.org
 mirror.nevacloud.com
 mirror.nforce.com
 mirror.niif.hu
@@ -3916,7 +3913,6 @@ mirror.team-cymru.com
 mirror.team-cymru.org
 mirror.tefexia.net
 mirror.thegigabit.com
-mirror.thunderhosting.cloud
 mirror.tngnet.com
 mirror.tochlab.net
 mirror.transip.net
@@ -4373,6 +4369,7 @@ ookla-ks.mercuryfiber.com
 ookla-lax.extentit.com
 ookla-london.briantbroadband.com
 ookla-london01.tropicalgames.net
+ookla-london3.tropicalhosting.net
 ookla-lyo.services.proxad.net
 ookla-mia.gigsouth.com
 ookla-mispeed.rackgenius.com
@@ -4826,8 +4823,6 @@ r2.daocloud.vip
 r2.dejavu.moe
 r2.dev
 r2.gear4music.com
-r2cdn.c7d.dev
-r2cdn.corespeed.io
 r2cdn.myshopline.com
 r34xyz.b-cdn.net
 rackcdn.com
@@ -5049,7 +5044,6 @@ sbcdnvideo.com
 sbl.onfastspring.com
 sc-cdn.com
 sc-cdn.net
-scdn.clerk.com
 scdn.co
 scene7.com
 schema-cf.bc0a.com
@@ -5103,7 +5097,6 @@ secure.beer7live.com
 seecdn.com
 seecdn.net
 seeusercontent.com
-segapi.clerk.com
 sendbird.com
 sendgrid.net
 sendspace.com
@@ -5166,7 +5159,6 @@ shopifycdn.com
 shoplineimg.com
 shoppulse88.store
 short.io
-showcase.abovemarket.com
 showtime.com
 shutterstock.com
 shw.io
@@ -6747,7 +6739,6 @@ spotifycodes.com
 spotifyforbrands.com
 spotifyjobs.com
 spotilocal.com
-spotlightimage.biggo.com
 spreadshirtmedia.com
 sprk1.radiokable.net
 spt-dal1.edgeuno.com
@@ -7074,7 +7065,6 @@ static.websites.data-crypt.com
 static.whatsapp.net
 static.wwto.net
 static.xxxshake.com
-static.yfsp.tv
 static.zaobao.com
 static.zuora.com
 static1.lottiefiles.com
