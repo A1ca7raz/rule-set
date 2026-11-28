@@ -190,6 +190,7 @@ amp.akamaized.net
 amplience.com
 ampproject.org
 ams-speedtest.isp.htb.systems
+ams.speedtest.rustbanned.net
 amsspeed.sharktech.net
 amsterdam.getstreamhosting.com
 amupdatedl.microsoft.com
@@ -299,6 +300,7 @@ apps.voxmedia.com
 appsflyersdk.com
 appspot.com
 appstore.com
+apt.armbian.com
 apt.tetaneutral.net
 apt.xpipe.io
 aptoide.com
@@ -608,6 +610,7 @@ bestfreecdn.com
 bestjavcdn.com
 bet
 bet365.com
+beta.armbian.com
 betterstackcdn.com
 bftuvip.com
 bfzypic.com
@@ -2361,6 +2364,7 @@ gitcdn.link
 gitcdn.top
 gitcdn.xyz
 githack.com
+github.armbian.com
 github.blog
 github.com
 github.dev
@@ -5041,6 +5045,7 @@ sb
 sb-cd.com
 sb-speedtest-1.twmbroadband.net
 sbcdnvideo.com
+sbcmirror.org
 sbl.onfastspring.com
 sc-cdn.com
 sc-cdn.net
@@ -5648,6 +5653,7 @@ speedtest-sin.melbicom.net
 speedtest-sjc.acreto.net
 speedtest-sjc.dish-wireless.com
 speedtest-sjc.sectrify.com
+speedtest-spo.fibranort.com.br
 speedtest-srv-a.homeworks.org
 speedtest-srv01.tut.net
 speedtest-stm.redeconecta.com
@@ -5680,6 +5686,7 @@ speedtest-zion.fireflyva.com
 speedtest-zl-1.zoominternet.net
 speedtest.0dayhost.com
 speedtest.100g.macarne.com
+speedtest.10gtelecomindia.com
 speedtest.139play.com
 speedtest.23m.com
 speedtest.3dnet.net.br
