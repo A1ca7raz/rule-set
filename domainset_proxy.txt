@@ -1742,6 +1742,7 @@ dialogflow.com
 dictionary.com
 digikeyassets.com
 digital-net-isp.com
+digitalassets.tesla.com
 digitalhub.fifa.com
 digitalocean.com
 digitaloceanspaces.com
