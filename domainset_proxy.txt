@@ -2906,6 +2906,7 @@ images.anandtech.com
 images.applegamingwiki.com
 images.arcpublishing.com
 images.arigatotravel.com
+images.barrons.com
 images.bfmtv.com
 images.blackmagicdesign.com
 images.blockscan.com
@@ -5863,6 +5864,7 @@ speedtest.dacomfibra.com
 speedtest.dakshbroadband.com
 speedtest.dal.hivelocity.net
 speedtest.dal1.nitelusa.net
+speedtest.dallas.xiber.net
 speedtest.dashcloudly.com
 speedtest.dataspindle.com
 speedtest.datatr.com
