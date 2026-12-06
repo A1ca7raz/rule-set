@@ -533,6 +533,7 @@ autodesk.com
 autodraw.com
 av-wiki.net
 av28.com
+avatar.erome.com
 avatar.stefanjudis.com
 avatars.dicebear.com
 avatars.hubspot.net
@@ -1333,6 +1334,7 @@ cdnweb.devolutions.net
 cdnyl.net
 cdpn.io
 cds.connatix.com
+cellular-st.pttnz.com
 centos-stream-distro.1gservers.com
 centos-stream.ip-connect.info
 centos-stream.koyanet.lv
@@ -4295,6 +4297,7 @@ ny1.ocean.host
 ny2-speedtest.tier.net
 ny3-speedtest.tier.net
 nyaa.land
+nyc.speedtest.flavius.cloud
 nyc01.screenshot.download
 nyc1-speedtest.webnx.com
 nycmetro-speedtest.reliablesite.net
@@ -4926,6 +4929,7 @@ rescript-lang.org
 resize-image.vocus.cc
 resizing.flixster.com
 resource-accel.fs.com
+resource.flomoapp.com
 resource.fs.com
 resource.logitech.com
 resource.logitechg.com
@@ -5037,6 +5041,7 @@ s3.us-west-004.backblazeb2.com
 s3.wasabisys.com
 s3media.squarespace.com
 s4.itho.me
+s53.erome.com
 s8.maxstream.org
 sa
 safebrowsing.apple
