@@ -2150,6 +2150,7 @@ files.readme.io
 files.scamadviser.com
 files.stripe.com
 files.thehackernews.com
+files.vmpal.com
 files.writefreely.org
 filestore.fortinet.com
 fimfiction-static.net
@@ -4440,6 +4441,7 @@ ookla.pye.as6453.net
 ookla.radishnetworks.net
 ookla.rbn.gr
 ookla.rcp.net
+ookla.services.proxad.net
 ookla.siditelecom-isp.com.br
 ookla.slimnet.com.br
 ookla.speedtest.cnix.cn
