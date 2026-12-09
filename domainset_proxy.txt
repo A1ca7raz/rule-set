@@ -5395,6 +5395,7 @@ speed.airmaxbroadband.com
 speed.airwavesinternet.com
 speed.alsalamnet.net
 speed.amazonett.com.br
+speed.ambalanet.com
 speed.as198997.net
 speed.beachnet.com.br
 speed.bitnettecnologia.com.br
