@@ -4378,6 +4378,7 @@ ookla-in.mercuryfiber.com
 ookla-ita.asanet.tec.br
 ookla-ks.mercuryfiber.com
 ookla-lax.extentit.com
+ookla-lhr.as36231.net
 ookla-london.briantbroadband.com
 ookla-london01.tropicalgames.net
 ookla-london3.tropicalhosting.net
@@ -6843,6 +6844,7 @@ st02.fynncloud.net
 st02.mtnsat.net
 st04.mtnsat.net
 st1-lax.panaops.com
+st1.cfhcable.net
 st1.htva.net
 st1.liberty-connect.com
 st1.ligtel.com
