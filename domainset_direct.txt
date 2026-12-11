@@ -344,7 +344,6 @@ codehub.cn
 coding.me
 coding.net
 collaborate.download.prss.microsoft.com
-collaborateppe.download.prss.microsoft.com
 collegeboard.org
 coloros.com
 com.cn
@@ -717,7 +716,6 @@ mpnbenefits.download.prss.microsoft.com
 mpnbenefitsrtl.download.prss.microsoft.com
 mpnbenefitsrtluat.download.prss.microsoft.com
 mrw.so
-msdn.download.prss.microsoft.com
 msdprod-ad.download.prss.microsoft.com
 msg.vg
 msproduct.download.prss.microsoft.com
@@ -932,7 +930,6 @@ storecorefulfillment.download.prss.microsoft.com
 storeedge.microsoft.com
 suning.cn
 suning.com
-surface.download.prss.microsoft.com
 surface.downloads.prss.microsoft.com
 szbdyd.com
 t.cn
