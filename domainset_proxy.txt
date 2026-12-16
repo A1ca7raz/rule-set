@@ -5895,6 +5895,7 @@ speedtest.dimdams.com
 speedtest.dllstx97.metronetinc.com
 speedtest.dme.fdcservers.net
 speedtest.dreamnetgigafiber.com
+speedtest.dropmail.icu
 speedtest.dsgroupmedia.com
 speedtest.dukekunshan.edu.cn
 speedtest.duocast.net
