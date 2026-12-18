@@ -4442,6 +4442,7 @@ ookla.pye.as6453.net
 ookla.radishnetworks.net
 ookla.rbn.gr
 ookla.rcp.net
+ookla.scaleblade.com
 ookla.services.proxad.net
 ookla.siditelecom-isp.com.br
 ookla.slimnet.com.br
@@ -5512,6 +5513,7 @@ speedman.hyperoptic.com
 speedmedia2.jfrog.com
 speednet-atn.brsserver.com.br
 speednet.brsserver.com.br
+speednetbc.brsserver.com.br
 speednld.phoenixnap.com
 speedshm1.jioconnect.com
 speedsin.phoenixnap.com
@@ -6333,6 +6335,7 @@ speedtest.sea1.hivelocity.net
 speedtest.sea1.nitelusa.net
 speedtest.seattle.wa.limewave.net
 speedtest.securenetfiber.com
+speedtest.securing365.com
 speedtest.secv.com
 speedtest.sentco.net
 speedtest.sercomm.com
