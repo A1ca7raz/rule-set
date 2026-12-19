@@ -5687,6 +5687,7 @@ speedtest-tpe.retn.net
 speedtest-tr-bursa.servosphere.net
 speedtest-tr.atakanozban.com
 speedtest-tr.the.hosting
+speedtest-tucson.ideatek.com
 speedtest-tus-az.ngxnetworks.net
 speedtest-txg.infinirc.net
 speedtest-uk.the.hosting
@@ -6199,6 +6200,7 @@ speedtest.ncn.net
 speedtest.nehost.site
 speedtest.neitel.net
 speedtest.nemr.net
+speedtest.nerdpol.online
 speedtest.nesildc.com
 speedtest.net
 speedtest.net360.cloud
