@@ -6028,6 +6028,7 @@ speedtest.iftecnologia.net.br
 speedtest.ihrtelecom.com
 speedtest.il.mycci.net
 speedtest.ilitha.com
+speedtest.ilpt.com
 speedtest.image1tech.net
 speedtest.imais.com.br
 speedtest.impactusnet.net.br
