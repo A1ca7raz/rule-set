@@ -137,6 +137,8 @@
 6600.org
 66law.cn
 71.am.com
+71edge.com
+71edge.net
 7766.org
 8686c.com
 88.com
@@ -1033,6 +1035,7 @@ wpscdn.cn
 wpscdn.com
 wscn.net
 wukong.com
+wxlivecdn.com
 x3322.net
 xhscdn.com
 xiachufang.com

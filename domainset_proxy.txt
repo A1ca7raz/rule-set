@@ -6490,6 +6490,7 @@ speedtest.vortexnetsol.com
 speedtest.vp23telecom.com
 speedtest.vt.mycci.net
 speedtest.vuduacres.com
+speedtest.vulut.com
 speedtest.waicore.com
 speedtest.wakewireless.net
 speedtest.war.fdcservers.net
@@ -6783,6 +6784,7 @@ spt-mia.edgeuno.com
 spt-noc.umal-nds.com
 spt-nyc.as13786.net
 spt-sjo1.edgeuno.com
+spt.ipnetbroadband.com
 spt.valexcloud.com
 spt2.valexcloud.com
 sptch2.taiwanmobile.com
