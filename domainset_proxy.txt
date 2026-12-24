@@ -904,6 +904,7 @@ cdn.cloud.unity.com
 cdn.cloudcraft.co
 cdn.cmcmarkets.com
 cdn.cms-twdigitalassets.com
+cdn.cnstrc.com
 cdn.cnx-software.com
 cdn.cocoapods.org
 cdn.codeblackbelt.com
