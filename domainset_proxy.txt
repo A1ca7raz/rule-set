@@ -737,6 +737,7 @@ c.tadst.com
 c1.newegg.com
 c4assets.com
 ca
+ca-speedtest.sitehub.com.ng
 ca.dyi.ng
 ca.nfs.pub
 ca00svp-speed11.svc.tds.net
@@ -2104,6 +2105,7 @@ fastly-s3.allmovie.com
 fastly.net
 fastlycdn.com
 fastlylb.net
+fat1-speedtest01.unwiredbb.net
 favicon.im
 favicon.pirsch.io
 favicone.com
@@ -4127,6 +4129,7 @@ msocsp.com
 mspeedtest.linkceara.com.br
 mta.newfold.com
 mtcspeedtest.catskill.net
+mtpkca-speedtest-ookla-01.st.charter.com
 mu.st.spacecore.pro
 mubicdn.net
 mui.com
@@ -4397,6 +4400,7 @@ ookla.amazoniasat-isp.com.br
 ookla.araujotelecom.com.br
 ookla.argsment.com
 ookla.as400442.net
+ookla.ayera.com
 ookla.bigredne.com
 ookla.ct8.as6453.net
 ookla.ddnsgeek.com
@@ -4448,9 +4452,11 @@ ookla.siditelecom-isp.com.br
 ookla.slimnet.com.br
 ookla.speedtest.cnix.cn
 ookla.surfinternet.com
+ookla.sv1.as6453.net
 ookla.svw.as6453.net
 ookla.tv2.as6453.net
 ookla.ukcell.net
+ookla.unwiredltd.com
 ookla.xponnet.com.br
 ookla01.citynet.net
 ookla1.ccspublichost.com
@@ -4459,6 +4465,7 @@ ookla1.talkiefiber.com
 ookla1.the.net.1310.io
 ookla2.eaglecable.net
 ookla2.mbspeed.net
+ookla6.eaglecable.net
 ooklaserver.asbn.va.ogital.net
 ooklaserver.atln.ga.ogital.net
 ooklaserver.dlls.tx.ogital.net
@@ -4500,6 +4507,7 @@ orionbrowser.com
 orl-vm-pro-app-ookl-01.smartcitytelecom.com
 os-cdn.virtfusion.net
 osmand.net
+ospeed1.cruzio.com
 oss-accelerate-overseas.aliyuncs.com
 oss-ap-northeast-1.aliyuncs.com
 oss-ap-northeast-2.aliyuncs.com
@@ -4522,6 +4530,7 @@ oss.moe.cat
 oss.ypt.com
 ossmirror.mycloud.services
 ossplanet.org
+ost-c1-h1.fmt.prodinfra.com
 otstatic.com
 outlook.com
 outlookmobile.com
@@ -4820,6 +4829,7 @@ qoeookla-albq-01.sys.comcast.net
 qoeookla-mimi-01.sys.comcast.net
 qoeookla-ncst-01.sys.comcast.net
 qoeookla-rmnd-01.sys.comcast.net
+qoeookla-scla-01.sys.comcast.net
 qoeookla-seat-01.sys.comcast.net
 qooqlevideo.com
 qspt.technofiber.net
@@ -5146,6 +5156,8 @@ sfbassets.com
 sfdcstatic.com
 sfiles.cnyes.cool
 sfmcompile.club
+sfosf0003paxiospeedtestserver01.wiline.com
+sfosfookla.wiline.com
 sfosj0096speedtestserver01.wiline.com
 sfosj0096speedtestserver02.wiline.com
 sft.if.usp.br
@@ -5253,6 +5265,7 @@ sndimg.com
 snippet.growsumo.com
 snippet.maze.co
 snippets.freshchat.com
+snloca-speedtest-ookla-01.st.charter.com
 sny.monosnap.com
 snzypic.com
 socdm.com
@@ -5558,6 +5571,7 @@ speedtest-cam1.cyberlink.net.br
 speedtest-cbr.cdn.on.net
 speedtest-chi.dish-wireless.com
 speedtest-chicago.ripplefiber.com
+speedtest-conc.waveip.org
 speedtest-cv-1.zoominternet.net
 speedtest-dallas.swyftfiber.com
 speedtest-dcy.ideatek.com
@@ -5744,6 +5758,7 @@ speedtest.alwyzon.net
 speedtest.ama-networx.net
 speedtest.amazonasfiber.com.br
 speedtest.amazontelecom.com.br
+speedtest.americancloud.com
 speedtest.americatelecom.net.br
 speedtest.amesiaaa.metronetinc.com
 speedtest.amnet.net.br
@@ -5759,6 +5774,7 @@ speedtest.angolacables.co.ao
 speedtest.ank01.edge.kernzen.com
 speedtest.anksoft.net
 speedtest.aoter.net
+speedtest.apfutura.net
 speedtest.apnet-rr.com.br
 speedtest.apnetbv.com.br
 speedtest.apnic.net
@@ -5779,6 +5795,7 @@ speedtest.as38915.net
 speedtest.as53597.net
 speedtest.asbn.va.wtsky.net
 speedtest.asimonetworks.com
+speedtest.aspirebroadband.net
 speedtest.asymptote.cc
 speedtest.atccomm.net
 speedtest.atl.fdcservers.net
@@ -5818,6 +5835,7 @@ speedtest.buzzbroadband.com
 speedtest.bwtelcom.net
 speedtest.ca-tr.kamatera.com
 speedtest.ca1.colobix.com
+speedtest.caltel.com
 speedtest.cascadecomm.com
 speedtest.cdlan.net
 speedtest.cdmsfirst.com
@@ -5849,6 +5867,7 @@ speedtest.cmltelephone.com
 speedtest.cns-internet.com
 speedtest.co-fi.net
 speedtest.cod4-server.com
+speedtest.colera.jctecnics.net
 speedtest.coliseunet.com.br
 speedtest.comunica.com
 speedtest.conectaamazonia.com.br
@@ -5858,6 +5877,7 @@ speedtest.conectstelecom.com.br
 speedtest.connectbv8.com.br
 speedtest.connectjasper.com
 speedtest.connectsp.com
+speedtest.consamtelecom.com
 speedtest.contabo.net
 speedtest.coopesantos.com
 speedtest.coreix.net
@@ -5926,6 +5946,7 @@ speedtest.euronettelecom.com.br
 speedtest.excom.net
 speedtest.extremanetwork.com.br
 speedtest.eyeit.com.br
+speedtest.ezwave.com
 speedtest.faelix.net
 speedtest.fastwyre.com
 speedtest.fbc-tele.com
@@ -6048,6 +6069,7 @@ speedtest.inoc.net
 speedtest.inovewifi.com
 speedtest.inovewifi.com.br
 speedtest.interligpro.com.br
+speedtest.internet314.com
 speedtest.internetbolaget.nu
 speedtest.internetsubway.com
 speedtest.intlink.com.br
@@ -6237,6 +6259,7 @@ speedtest.nwlab.org
 speedtest.nxt-telecom.com
 speedtest.nyc.elcro.digital
 speedtest.oa.net
+speedtest.oacys.com
 speedtest.oceansls.com
 speedtest.octelinfonet.com
 speedtest.oecfiber.com
@@ -6292,6 +6315,7 @@ speedtest.plusnetworks.com.br
 speedtest.pnb.vodafoneidea.com
 speedtest.pnpt.com
 speedtest.polycomm.net
+speedtest.poohslab.xyz
 speedtest.premieronline.net
 speedtest.previder.net
 speedtest.princemj.net
@@ -6317,8 +6341,10 @@ speedtest.revolutionbroadband.net
 speedtest.rfchost.net
 speedtest.rfnow.net
 speedtest.rlimn.com
+speedtest.robinsonhss.com
 speedtest.rochestercolo.com
 speedtest.rochmnaa.metronetinc.com
+speedtest.rocketbroadband.net
 speedtest.roraimanet.com.br
 speedtest.routinger.com.br
 speedtest.roweinternet.com
@@ -6330,6 +6356,7 @@ speedtest.sahinotomotiv.com
 speedtest.saidnettelecom.com.br
 speedtest.samparkinfo.com
 speedtest.sandiego.intrepidfiber.com
+speedtest.santlloren.jctecnics.net
 speedtest.sbcglobal.net
 speedtest.sc1.loopinternet.com
 speedtest.sea.accretive-networks.net
@@ -6366,6 +6393,8 @@ speedtest.skywaywest.net
 speedtest.slic.com
 speedtest.snghosting.com
 speedtest.snnet.com.br
+speedtest.sntc.ca.sailx.co
+speedtest.softcom.net
 speedtest.softechinfosol.com
 speedtest.softwareeni.com
 speedtest.sogetel.net
@@ -6407,6 +6436,7 @@ speedtest.tctelco.net
 speedtest.technobulut.com
 speedtest.technofiber.co
 speedtest.tefenet.com.br
+speedtest.tekify.com
 speedtest.telbo.net
 speedtest.telecablecr.com
 speedtest.telecaravaca.com
@@ -6459,6 +6489,7 @@ speedtest.us-ch.kamatera.com
 speedtest.us-la.kamatera.com
 speedtest.us-mi2.kamatera.com
 speedtest.us-ny2.kamatera.com
+speedtest.us-sc.kamatera.com
 speedtest.us-se.kamatera.com
 speedtest.us-tx.kamatera.com
 speedtest.us.grupogtd.com
@@ -6471,6 +6502,7 @@ speedtest.uvfiber.com
 speedtest.uzmansoft.net
 speedtest.vacastelecom.net
 speedtest.valleycom.com
+speedtest.vastnetworks.com
 speedtest.vc.shawcable.net
 speedtest.vel.as205941.net
 speedtest.velosonet.com.br
@@ -6536,6 +6568,7 @@ speedtest.zeer.com.br
 speedtest.zenex5ive.com
 speedtest.zentrointernet.com
 speedtest.zerospace.cloud
+speedtest.zetabroadband.com
 speedtest.zetrikcloud.com
 speedtest.zivlinaa.metronetinc.com
 speedtest.zoominternet.net
@@ -6629,6 +6662,7 @@ speedtest2-kc.kanren.net
 speedtest2-tor.teksavvy.com
 speedtest2.acentek.net
 speedtest2.aureon.com
+speedtest2.bluefur.net
 speedtest2.cfoc.tech
 speedtest2.dg-sys.net
 speedtest2.dpdfsd.com
@@ -7254,6 +7288,7 @@ stosat-ndhm-01.sys.comcast.net
 stosat-pima-01.sys.comcast.net
 stosat-plfi-08p.sys.comcast.net
 stosat-rvlt-01.sys.comcast.net
+stosat-scla-01.sys.comcast.net
 stosat-smil-01.sys.comcast.net
 stosat-tall-01.sys.comcast.net
 stoshawa.rogers.com
@@ -7327,6 +7362,7 @@ superfiliate-cdn.com
 superhumanstatic.com
 superuser.com
 supjav.com
+surfnetspeedtest.com
 surfshark.com
 surfsharkdns.com
 surge-activation.com
@@ -7410,6 +7446,7 @@ test.internetliontelecom.com.br
 test.logae.net.br
 test.manyse.com
 test.mycloudvps.net
+test.nextlevel.net
 test.rconnects.com
 test.rnfibra.com.br
 test.slic.com
@@ -7827,6 +7864,7 @@ velocidade.conectato.com.br
 velocidade.csrnetwork.com.br
 velocidade.danieltechpro.com
 velocidade.exytelecom.com.br
+velocidade.futuredigital.net.br
 velocidade.gcnetprovedor.com.br
 velocidade.giga7telecom.com.br
 velocidade.gtmtelecom.com.br
