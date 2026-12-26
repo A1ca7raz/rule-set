@@ -1995,6 +1995,7 @@ eggjs.org
 ehgt.org
 eightcha.com
 elasticbeanstalk.com
+elfsightcdn.com
 elgoog.im
 ellsworth.from-ks.com
 elmirror.cl
@@ -3633,6 +3634,7 @@ media.hachyderm.io
 media.infosec.exchange
 media.inhumanity.com
 media.invisioncic.com
+media.jewelfeed.com
 media.karousell.com
 media.kit.com
 media.lantern.io
@@ -3987,7 +3989,6 @@ mirrorbits.lineageos.org
 mirrors-ubuntu.behostings.com
 mirrors.accretive-networks.net
 mirrors.advancedhosters.com
-mirrors.aliyun.com
 mirrors.arpnetworks.com
 mirrors.asnet.am
 mirrors.atlas.net.co
