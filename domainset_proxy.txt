@@ -616,6 +616,7 @@ betterstackcdn.com
 bftuvip.com
 bfzypic.com
 bg
+bgbstatic.com
 bgm.tv
 bgp.tools
 bgstatic.com
@@ -1024,6 +1025,7 @@ cdn.javmiku.com
 cdn.jetboost.io
 cdn.jetphotos.com
 cdn.jitbit.com
+cdn.jjdsn.site
 cdn.joincommunity.xyz
 cdn.joinhoney.com
 cdn.jolipage.co
@@ -3025,6 +3027,7 @@ img.fastcybers.com
 img.foresightnews.pro
 img.fortawesome.com
 img.fzf404.art
+img.gurenla.com
 img.haiwaikan.com
 img.hellofresh.com
 img.helpnetsecurity.com
@@ -6683,6 +6686,7 @@ speedtest2.pa.mycci.net
 speedtest2.pacificinternet.com
 speedtest2.par2.as216190.net
 speedtest2.phx.1gservers.com
+speedtest2.poohslab.xyz
 speedtest2.rainbowtel.net
 speedtest2.rhitcr.com
 speedtest2.sailweb.cloud
@@ -8151,6 +8155,7 @@ www.pngmart.com
 www.s81c.com
 www.tbstat.com
 www.typescriptlang.org
+wwwfile.realtek.com
 wwwimages2.adobe.com
 wybo-speedtest.northstate.net
 x-art.com
