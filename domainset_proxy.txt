@@ -5349,6 +5349,7 @@ sp1.vaskywire.net
 sp1.vilanetce.com.br
 sp1.virtualnet.log.br
 sp1.vlink.net.br
+sp1.vmofiber.com
 sp1.worldfibernet.com
 sp2.janusnetworks.com
 sp2.semfronteiras.net.br
