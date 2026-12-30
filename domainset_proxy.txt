@@ -154,6 +154,7 @@ aiv-delivery.net
 ajax.cat.net
 ajax.microsoft.com
 ajay.app
+ak.dropmail.icu
 ak.sail-horizon.com
 akamai-assets.squarespace.com
 akamai.net
@@ -5531,6 +5532,7 @@ speedlon.hyperoptic.com
 speedman.hyperoptic.com
 speedmedia2.jfrog.com
 speednet-atn.brsserver.com.br
+speednet-jutaitelecom.brsserver.com.br
 speednet.brsserver.com.br
 speednetbc.brsserver.com.br
 speednld.phoenixnap.com
