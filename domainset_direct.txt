@@ -1,6 +1,7 @@
 +.steamstatic.com
 -.127.skk.moe
 -.acg.tv
+-.api.deepseek.com
 -.api.smoot.apple.cn
 -.app.jianguoyun.com
 -.app.viayoo.com
@@ -564,6 +565,7 @@ huawei.cn
 huawei.com
 huaweimobilewifi.com
 huaweistatic.com
+huazhu.com
 huolala.cn
 huoshan.com
 huoshanstatic.com
@@ -575,10 +577,12 @@ huya.com
 hwccpc.cn
 hwccpc.com
 hwht.com
+hworld.com
 hwtrip.com
 hwwt8.com
 hycdn.cn
 hycdn.com
+hypergryph.com
 i4.cn
 ialicdn.com
 ibreader.com
@@ -892,6 +896,7 @@ scopus.com
 sdbits.org
 sdx.microsoft.com
 segmentfault.com
+servicewechat.com
 sevencdn.com
 shangri-la.com
 sharepoint.cn
