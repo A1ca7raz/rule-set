@@ -6567,6 +6567,7 @@ speedtest.x-tabqa.com
 speedtest.xcdtelecom.com
 speedtest.xcelx.net
 speedtest.xipnet.com
+speedtest.xn--netcastrotelecomunicao-x4b9g.com.br
 speedtest.xprimehost.com
 speedtest.xstreamservices.com
 speedtest.xxs-speedtest-zxxy.me
