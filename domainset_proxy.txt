@@ -4424,6 +4424,7 @@ ookla.gru.net
 ookla.hk2.as6453.net
 ookla.idnet.net
 ookla.jgainterlinktelecom.com.br
+ookla.kalafunga.net
 ookla.la.ca.sharktech.net
 ookla.lanetcie.net
 ookla.ldn.as6453.net
@@ -5867,6 +5868,7 @@ speedtest.circlebwirelessllc.com
 speedtest.citizens.coop
 speedtest.citycom-austria.com
 speedtest.civitanet.com
+speedtest.clickinformatica.net
 speedtest.cloudinet.com.br
 speedtest.clouvider.net
 speedtest.cltel.com
